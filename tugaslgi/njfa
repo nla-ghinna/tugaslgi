@@ -1,0 +1,35 @@
+import React from 'react'
+import Image from 'next/image'
+
+function page() {
+  return (
+    <div>
+      
+      <div className='bg-white h-full'></div>
+
+      <div className='flex'>
+        <Image src="/Assets/logoo.png" alt="gambar" width={85} height={85} />
+        <h1 className='text-gray-900 text-2xl font-bold mt-5'>Mwehehh Studio</h1>
+        <div className='flex ml-auto mr-10'>
+        <Image src="/Assets/ppbiruorang.png" alt="gambar" width={60} height={50}/>
+        <h1 className='text-gray-900 text-2xl font-bold mt-5 ml-3'>Ghinn</h1>
+        <h1 className='text-gray-900 text-2xl font-bold mt-5 ml-3'>⏷</h1>
+        </div>
+      </div>
+
+      <div className='flex justify-between'>
+        <div className='bg-white h-40 w-160 rounded-2xl shadow-2xl ml-5'>
+            <div className='bg-gray-700 h-10 w-160 rounded-t-lg pt-1.5 pl-5'>
+                <h1 className='text-white font-semibold '>📢 Jurnal Mengajar</h1>
+            </div>
+        </div>
+      </div>
+
+      
+
+
+    </div>
+  )
+}
+
+export default page
